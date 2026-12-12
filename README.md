@@ -1,7 +1,8 @@
 # Two Singularities — the record
 
 This repository holds the rules and the record for *Two Singularities*, a book published each year on
-7 January, starting on 7 January 2027.
+7 January, starting on 7 January 2028 (moved from 2027 on 2026-12-11; see
+`protocol/correction-2026-12-11-first-edition-date.md`).
 
 In each edition, four of that year's leading AI models read
 [Thon Ly's research corpus](https://thonly.org/research) through its
